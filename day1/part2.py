@@ -15,8 +15,8 @@ result = 1
 print(count_dict)
 
 for _ in range(3):
-    max_key = max(count_dict, key=count_dict.get)
-    result *= max_key
-    count_dict[max_key] = 0
+    min_key = min(count_dict, key=count_dict.get)
+    result *= min_key
+    del count_dict[min_key]
 
 print(result)
